@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+# IDEs
+.idea/
+.vscode/
+.claude/
+# Jupyter
+.ipynb_checkpoints/
+# OS files
+Thumbs.db
+.DS_Store
+# Archives and course handouts
+*.rar
+*.zip
+*.7z
+*.tar
+*.gz
+*.tgz
+*.bz2
+*.xz
+*.pdf
+*.pptx
+# Generated output folders
+outputs/
+results/
+output_task1/
+output_task2/
+HW_15_output/
+# Temporary files
+*.tmp
+*.log
